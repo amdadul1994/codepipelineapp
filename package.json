@@ -1,0 +1,14 @@
+{
+  "name": "eb-docker-demo",
+  "version": "1.0.0",
+  "description": "Demo Docker web application for AWS Elastic Beanstalk",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
